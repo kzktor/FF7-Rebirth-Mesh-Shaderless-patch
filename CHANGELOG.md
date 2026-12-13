@@ -1,6 +1,6 @@
-# Changelog
+﻿# Changelog
 
-## Unreleased: wave-size repair for GCN/older GPUs (AMD Vega and earlier)
+## v0.4.0-beta (2026-12-13): AMD GCN/Vega support (wave-size repair)
 
 - **Fixes a crash on GPUs that can only run 64-wide waves.** Some of the game's own compute shaders
   declare `WaveSize=32` in their DXIL metadata. GCN-class hardware (AMD Vega and earlier) reports
@@ -27,7 +27,7 @@
 ## v0.3.1-beta (2026-11-03): drag-and-drop install
 
 - **Install by dragging one folder:** the release zip now mirrors the game folder. Drag its `End` folder
-  into the game folder (Steam: Manage → Browse local files) and start the game; no script, Python or
+  into the game folder (Steam: Manage 鈫?Browse local files) and start the game; no script, Python or
   download. Uninstall by deleting `End\Binaries\Win64\d3d12.dll` and `End\Binaries\Win64\meshemu`.
 - **DirectX Shader Compiler bundled:** the package includes the official DXC 1.8.2502 `dxcompiler.dll`
   (open source; its licenses are in `meshemu\tools\dxc-licenses`). `dxil.dll` is no longer needed:
